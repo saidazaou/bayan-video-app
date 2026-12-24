@@ -1,0 +1,85 @@
+{
+ "version": "88165b06e5bc",
+ "models": {
+  "whisper": {
+   "size": 51800599,
+   "files": {
+    "encoder": {
+     "size": 24099385,
+     "download": 15689364,
+     "parts": [
+      "whisper-encoder.0.bin",
+      "whisper-encoder.1.bin"
+     ]
+    },
+    "decoder": {
+     "size": 50529726,
+     "download": 35741699,
+     "parts": [
+      "whisper-decoder.0.bin",
+      "whisper-decoder.1.bin",
+      "whisper-decoder.2.bin"
+     ]
+    },
+    "tokens": {
+     "size": 816730,
+     "download": 369536,
+     "parts": [
+      "whisper-tokens.0.bin"
+     ]
+    }
+   }
+  },
+  "supertonic": {
+   "size": 84755773,
+   "files": {
+    "duration": {
+     "size": 2136446,
+     "download": 1788526,
+     "parts": [
+      "supertonic-duration.0.bin"
+     ]
+    },
+    "text": {
+     "size": 9702229,
+     "download": 8563674,
+     "parts": [
+      "supertonic-text.0.bin"
+     ]
+    },
+    "estimator": {
+     "size": 65620383,
+     "download": 54205751,
+     "parts": [
+      "supertonic-estimator.0.bin",
+      "supertonic-estimator.1.bin",
+      "supertonic-estimator.2.bin",
+      "supertonic-estimator.3.bin"
+     ]
+    },
+    "vocoder": {
+     "size": 25991286,
+     "download": 19688470,
+     "parts": [
+      "supertonic-vocoder.0.bin",
+      "supertonic-vocoder.1.bin"
+     ]
+    },
+    "indexer": {
+     "size": 262144,
+     "download": 24243,
+     "parts": [
+      "supertonic-indexer.0.bin"
+     ]
+    },
+    "voice": {
+     "size": 517168,
+     "download": 485109,
+     "parts": [
+      "supertonic-voice.0.bin"
+     ]
+    }
+   }
+  }
+ }
+}
